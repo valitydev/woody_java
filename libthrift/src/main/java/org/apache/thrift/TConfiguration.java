@@ -64,7 +64,7 @@ public class TConfiguration {
 
   public static final TConfiguration DEFAULT = new Builder().build();
 
-  public static Builder custom() {
+  public static TConfiguration.Builder custom() {
     return new Builder();
   }
 
