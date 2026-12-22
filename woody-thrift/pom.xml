@@ -7,7 +7,7 @@
     <parent>
         <artifactId>woody</artifactId>
         <groupId>dev.vality.woody</groupId>
-        <version>4.0.0</version>
+        <version>5.0.0</version>
     </parent>
 
     <artifactId>woody-thrift</artifactId>
@@ -58,7 +58,7 @@
         <dependency>
             <groupId>org.apache.httpcomponents.core5</groupId>
             <artifactId>httpcore5</artifactId>
-            <version>5.3.6</version>
+            <version>5.4.4</version>
         </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
@@ -92,7 +92,7 @@
         <dependency>
             <groupId>org.apache.httpcomponents.client5</groupId>
             <artifactId>httpclient5</artifactId>
-            <version>5.5.1</version>
+            <version>5.6.5</version>
         </dependency>
         <dependency>
             <groupId>org.easymock</groupId>
